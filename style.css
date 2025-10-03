@@ -1,0 +1,217 @@
+* {
+    padding: 0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.cabecalho {
+    display: flex;
+    margin: 2vw;
+    justify-content: space-between;
+}
+
+.esquerda {
+    display: flex;
+    align-items: center;
+    gap: 7vw;
+}
+
+.navbar ul{
+    display: flex;
+    gap: 4vw;
+}
+
+.navbar li{
+    display: flex;
+    gap: 4vw;
+    list-style: none;
+}
+
+.navbar a {
+    color: #667085;
+    text-decoration: none;
+}
+
+.direita {
+    display: flex;
+    gap: 3vw;
+    align-items: center;
+}
+
+.direita a {
+    text-decoration: none;
+}
+
+.login {
+    color: #667085;
+}
+
+.register {
+    color: white;
+    background-color: #8e2424;
+    padding: 1vw;
+    border-radius: 1vw;
+}
+
+.sobreNos {
+    display: flex;
+    flex-direction: column;
+    gap: 1vw;
+    margin: 7vw;
+    text-align: center;
+}
+
+.sobreNos h4 {
+    color: #8e2424;
+}
+
+.descricao {
+    color: #667085;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 2vw;
+}
+
+.card {
+    display: flex;
+    width: 20vw;
+    gap: 1vw;
+    flex-direction: column;
+}
+
+.card h1 {
+    color: #8e2424;
+    font-size: 4vw;
+}
+
+.talentos {
+    margin: 7vw;
+    display: flex;
+    justify-self: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+.informacao {
+    display: flex;
+    flex-direction: column;
+    gap: 2vw;
+    margin: 5vw;
+}
+
+.aviso {
+    color: #8e2424;
+}
+
+.informacao span {
+    color: #667085;
+}
+
+.vagas {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 1vw;
+}
+
+.vaga {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2vw;
+}
+
+.titulo {
+    font-size: 1.5vw;
+}
+
+.design {
+    border: solid 1px #cbcdd1;
+    display: flex;
+    padding: 2vw;
+    padding-right: 23vw;
+    border-radius: 1vw;
+    flex-direction: column;
+    gap: 1.5vw;
+}
+
+.info {
+    display: flex;
+    gap: 2vw;
+    color: #667085;
+}
+
+.depoimentos {
+    margin: 10vw;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    gap: 1.5vw;
+}
+
+.depoimentos img {
+    height: auto;
+    width: 3.2vw;
+}
+
+.depoimentos h4 {
+    color: #8e2424;
+}
+
+.trabalho {
+    color: #667085;
+}
+
+.formulario {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    gap: 2vw;
+    margin: 8vw;
+}
+
+.formulario span {
+    color: #667085;
+}
+
+.oportunidade {
+    display: flex;
+    flex-direction: column;
+    gap: 1vw;
+}
+
+.oportunidade span {
+    color: #667085;
+}
+
+.empresa {
+    color: #98a2b3;
+    font-size: small;
+}
+
+.cadastro {
+    display: flex;
+    gap: 1vw;
+}
+
+.email {
+    padding: 1vw;
+    padding-right: 4vw;
+    border: 1px solid #98a2b3;
+    border-radius: 0.5vw;
+    color: #5d626e;
+}
+
+.botao {
+    padding: 1vw;
+    color: white;
+    background-color: #8e2424;
+    border: none;
+    border-radius: 0.5vw;
+}
